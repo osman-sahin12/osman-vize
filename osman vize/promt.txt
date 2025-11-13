@@ -1,0 +1,1 @@
+en üstte içerik başlığı yazan hemen altında mavi renkli orta boyda dikdörtgen köşeleri oval olan bir buton altına da dikdörtgen ekrana tam sığan köşeleri oval olan bir resim ekle altına uzun bir paragraf paragrafın altınada siyah renkte dikdörtgen köşeleri oval bir buton yap en alttaki siyah buton sayfayı ortalasın ve ekrana 0,5 inç şeklinde açıklıkta olsun
